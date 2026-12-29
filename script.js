@@ -1,10 +1,1 @@
-const menuButton = document.querySelector('.menu-toggle');
-const navigation = document.querySelector('#nav');
-menuButton.addEventListener('click', () => {
-  const isOpen = navigation.classList.toggle('open');
-  menuButton.setAttribute('aria-expanded', String(isOpen));
-});
-navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-  navigation.classList.remove('open');
-  menuButton.setAttribute('aria-expanded', 'false');
-}));
+const menu=document.querySelector('.menu'),nav=document.querySelector('.nav');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation')});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}));document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{const f=btn.dataset.filter;document.querySelectorAll('.filter').forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',String(b===btn))});document.querySelectorAll('.project').forEach(card=>card.hidden=f!=='all'&&card.dataset.type!==f)}));document.querySelector('#contact-form').addEventListener('submit',e=>{e.preventDefault();const form=e.currentTarget;if(!form.reportValidity())return;const d=new FormData(form);const body='Name: '+d.get('name')+'\nReply email: '+d.get('email')+'\n\n'+d.get('message');document.querySelector('#status').textContent='Your email app should open. Review the message and press Send there.';location.href='mailto:ochiengslyze19@gmail.com?subject='+encodeURIComponent(d.get('subject'))+'&body='+encodeURIComponent(body)});
