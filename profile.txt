@@ -1,0 +1,40 @@
+SYLVESTER OCHIENG
+IT STUDENT | ASPIRING WEB DEVELOPER
+Kenya
+Email: ochiengslyze19@gmail.com
+
+PROFILE
+I am an Information Technology student developing practical skills in web development, programming and computer systems. I enjoy learning by building projects, solving problems and creating clear, useful digital experiences.
+
+AREAS OF INTEREST
+- Responsive website development
+- Programming and problem solving
+- Computer systems and IT support
+- User interface design
+- Technology for everyday solutions
+
+TECHNICAL SKILLS
+- HTML and CSS
+- Bootstrap
+- JavaScript fundamentals
+- C and Python fundamentals
+- GitHub and Visual Studio Code
+- Windows and Linux fundamentals
+
+SELECTED LEARNING PROJECTS
+1. Student Registration Interface
+A web-based registration experience focused on clear forms and organised student information.
+
+2. KUCSA Gallery Concept
+A media-gallery concept for presenting learning resources and videos.
+
+3. Programming Practice
+Small exercises and experiments to strengthen foundations in C, Python and JavaScript.
+
+CAREER INTEREST
+I am interested in opportunities to keep learning, contribute to practical technology projects and develop my skills through hands-on experience.
+
+CONTACT
+Email: ochiengslyze19@gmail.com
+
+Note: This is a portfolio profile, not a formal CV. Add your education institution, course dates, project links and any verified achievements before using it as a job application CV.
